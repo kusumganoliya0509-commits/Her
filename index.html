@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ASCII Vision | Halftone Portrait Generator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo">ASCII<span>VISION</span></div>
+        <p>TURN YOUR PHOTOS INTO DOT ART</p>
+    </header>
+
+    <main class="container">
+
+        <section class="intro">
+            <h1>Halftone Portrait Generator</h1>
+            <p>
+                Upload your photo and transform it into beautiful
+                dotted artwork.
+            </p>
+        </section>
+
+        <section class="workspace">
+
+            <div class="controls">
+
+                <h2>Image Settings</h2>
+
+                <label for="imageUpload" class="upload-box">
+                    <span class="upload-icon">＋</span>
+                    <strong>Upload Your Image</strong>
+                    <small>Click here to select a photo</small>
+                </label>
+
+                <input
+                    type="file"
+                    id="imageUpload"
+                    accept="image/*"
+                    hidden
+                >
+
+                <div class="control-group">
+                    <div class="label-row">
+                        <label for="detail">Dot Detail</label>
+                        <span id="detailValue">110</span>
+                    </div>
+
+                    <input
+                        type="range"
+                        id="detail"
+                        min="40"
+                        max="220"
+                        value="110"
+                    >
+                </div>
+
+                <div class="control-group">
+                    <div class="label-row">
+                        <label for="brightness">Brightness</label>
+                        <span id="brightnessValue">0</span>
+                    </div>
+
+                    <input
+                        type="range"
+                        id="brightness"
+                        min="-100"
+                        max="100"
+                        value="0"
+                    >
+                </div>
+
+                <div class="control-group">
+                    <div class="label-row">
+                        <label for="contrast">Contrast</label>
+                        <span id="contrastValue">100</span>
+                    </div>
+
+                    <input
+                        type="range"
+                        id="contrast"
+                        min="50"
+                        max="200"
+                        value="100"
+                    >
+                </div>
+
+                <div class="control-group">
+                    <div class="label-row">
+                        <label for="dotSize">Dot Size</label>
+                        <span id="dotSizeValue">100%</span>
+                    </div>
+
+                    <input
+                        type="range"
+                        id="dotSize"
+                        min="30"
+                        max="150"
+                        value="100"
+                    >
+                </div>
+
+                <div class="button-group">
+                    <button id="resetBtn" class="secondary-btn">
+                        Reset
+                    </button>
+
+                    <button id="downloadBtn" class="primary-btn" disabled>
+                        Download PNG
+                    </button>
+                </div>
+
+                <p id="statusText" class="status">
+                    Upload an image to get started.
+                </p>
+
+            </div>
+
+            <div class="preview-area">
+
+                <div class="preview-heading">
+                    <h2>Your Artwork</h2>
+                    <span class="live-label">● LIVE PREVIEW</span>
+                </div>
+
+                <div class="canvas-container">
+                    <canvas id="artCanvas"></canvas>
+
+                    <div id="placeholder" class="placeholder">
+                        <div class="placeholder-icon">✦</div>
+                        <h3>Your artwork will appear here</h3>
+                        <p>Upload a photo to create your dotted portrait.</p>
+                    </div>
+                </div>
+
+                <p class="preview-note">
+                    Your image is processed in your browser.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Made with creativity ✦ ASCII Vision</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
